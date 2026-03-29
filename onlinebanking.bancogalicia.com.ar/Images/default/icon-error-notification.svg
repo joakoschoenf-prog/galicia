@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="36px" height="36px" viewBox="0 0 36 36" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 63 (92445) - https://sketch.com -->
+    <title>error-icon-notification</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <circle id="path-1" cx="16" cy="16" r="15"></circle>
+        <filter x="-23.3%" y="-16.7%" width="146.7%" height="146.7%" filterUnits="objectBoundingBox" id="filter-2">
+            <feOffset dx="0" dy="2" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="2" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0.81323596   0 0 0 0 0   0 0 0 0 0  0 0 0 0.08 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="error-icon-notification" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="icon-/-alert-/-error" transform="translate(2.000000, 2.000000)">
+            <g id="Group">
+                <g id="Icon">
+                    <g id="Shadow" fill="black" fill-opacity="1">
+                        <use filter="url(#filter-2)" xlink:href="#path-1"></use>
+                    </g>
+                    <circle id="Oval" fill="#E21414" cx="16" cy="16" r="16"></circle>
+                </g>
+                <path d="M16,13.5 C16.8284271,13.5 17.5,14.171656 17.5,14.997101 L17.5,22.002899 C17.5,22.7810882 16.9102281,23.4206024 16.1453629,23.4931467 L16,23.5 C15.1715729,23.5 14.5,22.828344 14.5,22.002899 L14.5,14.997101 C14.5,14.2189118 15.0897719,13.5793976 15.8546371,13.5068533 L16,13.5 Z M16,8.5 C16.9647887,8.5 17.75,9.284 17.75,10.24825 C17.75,11.21425 16.9647887,12 16,12 C15.0352113,12 14.25,11.21425 14.25,10.24825 C14.25,9.284 15.0352113,8.5 16,8.5 Z" id="icon" fill="#FFFFFF" transform="translate(16.000000, 16.000000) scale(1, -1) translate(-16.000000, -16.000000) "></path>
+            </g>
+        </g>
+    </g>
+</svg>

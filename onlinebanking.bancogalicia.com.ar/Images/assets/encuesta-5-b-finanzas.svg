@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg"  viewBox="0 0 96 96">
+    <defs>
+        <filter id="l2n8spwy4a">
+            <feColorMatrix in="SourceGraphic" values="0 0 0 0 0.168627 0 0 0 0 0.168627 0 0 0 0 0.168627 0 0 0 1.000000 0"/>
+        </filter>
+    </defs>
+    <g fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g>
+            <g>
+                <g filter="url(#l2n8spwy4a)" transform="translate(-586.000000, -316.000000) translate(263.000000, 284.000000) translate(255.000000, 0.000000)">
+                    <g stroke="#000">
+                        <path stroke-width="2.857" d="M15.644 14v64-64zM79.644 78h-64 64z" transform="translate(68.000000, 32.000000)"/>
+                        <path stroke-width="2.84" d="M64 54.247L80 54.247 80 38.247" transform="translate(68.000000, 32.000000) translate(72.000000, 46.247421) scale(1, -1) translate(-72.000000, -46.247421)"/>
+                        <path stroke-width="2.84" d="M77.709 68.39L53.415 45.617 41.283 57.004 23.499 40.333" transform="translate(68.000000, 32.000000) translate(50.604039, 54.361577) scale(1, -1) translate(-50.604039, -54.361577)"/>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

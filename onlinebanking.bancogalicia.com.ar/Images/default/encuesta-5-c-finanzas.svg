@@ -1,0 +1,13 @@
+<svg viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <filter color-interpolation-filters="auto" id="a">
+            <feColorMatrix in="SourceGraphic" values="0 0 0 0 0.980392 0 0 0 0 0.392157 0 0 0 0 0.000000 0 0 0 1.000000 0"/>
+        </filter>
+    </defs>
+    <g transform="translate(-46)" filter="url(#a)" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g stroke="#000">
+            <path d="M61.644 14v64-64zM125.644 78h-64 64z" stroke-width="2.857"/>
+            <path stroke-width="2.84" d="m107.874 40.59 15.455-4.14 4.14 15.454M102.396 68.39 89.66 55.654l-6.36 6.368-9.324-9.323h-6.23M102.396 68.39l20.41-30.805"/>
+        </g>
+    </g>
+</svg>

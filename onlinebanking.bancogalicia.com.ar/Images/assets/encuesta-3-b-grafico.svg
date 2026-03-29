@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 80 80">
+    <defs>
+        <circle id="gxsil5c70a" cx="40" cy="40" r="33.333"/>
+    </defs>
+    <g fill="none" fill-rule="evenodd">
+        <g>
+            <g>
+                <g transform="translate(-594 -324) translate(518 284) translate(76 40)">
+                    <mask id="6fy5eira4b" fill="#fff">
+                        <use xlink:href="#gxsil5c70a"/>
+                    </mask>
+                    <use stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.381" xlink:href="#gxsil5c70a"/>
+                    <path fill="#2B2B2B" fill-opacity=".3" d="M40 3.835L40 39.632 65.49 65.122 74.049 52.272 75.797 38.711 74.049 26.349 65.49 14.056 55.65 7.014z" mask="url(#6fy5eira4b)"/>
+                    <circle cx="40" cy="40" r="3.333" fill="#000" mask="url(#6fy5eira4b)"/>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

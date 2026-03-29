@@ -1,0 +1,21 @@
+<svg width="88" height="88" viewBox="0 0 88 88" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_16956_672)">
+<rect width="88" height="88" rx="8" fill="#F4F4F4"/>
+<rect width="3.58765" height="15.79" rx="1.79382" transform="matrix(-0.8754 -0.483398 0.516787 -0.856114 31.105 73.3336)" fill="#FE6529" stroke="black" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect width="3.58764" height="15.79" rx="1.79382" transform="matrix(0.8754 -0.483398 -0.516787 -0.856114 57.7325 73.3336)" fill="#FE6529" stroke="black" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect width="3.56275" height="15.7424" rx="1.53846" transform="matrix(-0.999984 -0.00558941 -0.00543269 0.999985 45.4428 14.6865)" fill="#3381ED" stroke="black" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="51.6425" y="33.033" width="15.6598" height="15.7424" rx="6.15385" transform="rotate(180 51.6425 33.033)" fill="#FE6529" stroke="black" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="43.9999" cy="45.0001" r="24" fill="#3381ED" stroke="black" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M44 65.0002C55.0457 65.0002 64 56.0459 64 45.0002C64 33.9545 55.0457 25.0002 44 25.0002C32.9543 25.0002 24 33.9545 24 45.0002C24 56.0459 32.9543 65.0002 44 65.0002Z" fill="white"/>
+<path d="M43.9994 53.3973V45.0943L33.5281 33.5113" stroke="black" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60.3134 45.0002H62.9911" stroke="black" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M44 61.3225V64.0106" stroke="black" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M43.9995 25.99V28.6781" stroke="black" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M25.042 45.0003H27.7197" stroke="black" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs>
+<clipPath id="clip0_16956_672">
+<rect width="88" height="88" rx="8" fill="white"/>
+</clipPath>
+</defs>
+</svg>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="36px" height="36px" viewBox="0 0 36 36" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 63 (92445) - https://sketch.com -->
+    <title>check-icon-notification</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <circle id="path-1" cx="16" cy="16" r="15"></circle>
+        <filter x="-23.3%" y="-16.7%" width="146.7%" height="146.7%" filterUnits="objectBoundingBox" id="filter-2">
+            <feOffset dx="0" dy="2" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="2" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0.431372549   0 0 0 0 0.807843137   0 0 0 0 0.509803922  0 0 0 0.08 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="check-icon-notification" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="icon-/-alert-/-check" transform="translate(2.000000, 2.000000)">
+            <g id="Icon">
+                <g id="Shadow" fill="black" fill-opacity="1">
+                    <use filter="url(#filter-2)" xlink:href="#path-1"></use>
+                </g>
+                <circle id="Oval" fill="#6ECE82" cx="16" cy="16" r="16"></circle>
+                <polyline id="Path-4" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" points="22.023308 12.369676 13.5156455 20.8830136 10 17.36992"></polyline>
+            </g>
+        </g>
+    </g>
+</svg>

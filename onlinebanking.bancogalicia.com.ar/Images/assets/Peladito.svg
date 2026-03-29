@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="20" height="20" viewBox="0 0 20 20">
+    <defs>
+        <path id="a" d="M0 0h240v800H0z"/>
+        <filter id="b" width="121.7%" height="106.5%" x="-10.8%" y="-3.2%" filterUnits="objectBoundingBox">
+            <feMorphology in="SourceAlpha" radius="12" result="shadowSpreadInner1"/>
+            <feGaussianBlur in="shadowSpreadInner1" result="shadowBlurInner1" stdDeviation="12"/>
+            <feOffset dx="-16" in="shadowBlurInner1" result="shadowOffsetInner1"/>
+            <feComposite in="shadowOffsetInner1" in2="SourceAlpha" k2="-1" k3="1" operator="arithmetic" result="shadowInnerInner1"/>
+            <feColorMatrix in="shadowInnerInner1" values="0 0 0 0 0.2 0 0 0 0 0.101960784 0 0 0 0 0.0470588235 0 0 0 0.02 0"/>
+        </filter>
+    </defs>
+    <g fill="none" fill-rule="evenodd">
+        <g transform="translate(-24 -85)">
+            <use fill="#FFF" xlink:href="#a"/>
+            <use fill="#000" filter="url(#b)" xlink:href="#a"/>
+        </g>
+        <g stroke="#6A6A6A" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="10" cy="7" r="2"/>
+            <path d="M6 15a4 4 0 1 1 8 0"/>
+            <circle cx="10" cy="10" r="9.375"/>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="34" height="34" viewBox="0 0 34 34">
+    <defs>
+        <linearGradient id="c" x1="0%" y1="0%" y2="100%">
+            <stop offset="0%" stop-color="#FFC600"/>
+            <stop offset="100%" stop-color="#F80"/>
+        </linearGradient>
+        <circle id="b" cx="16" cy="16" r="16"/>
+        <filter id="a" width="112.5%" height="112.5%" x="-6.3%" y="-3.1%" filterUnits="objectBoundingBox">
+            <feOffset dy="1" in="SourceAlpha" result="shadowOffsetOuter1"/>
+            <feGaussianBlur in="shadowOffsetOuter1" result="shadowBlurOuter1" stdDeviation=".5"/>
+            <feComposite in="shadowBlurOuter1" in2="SourceAlpha" operator="out" result="shadowBlurOuter1"/>
+            <feColorMatrix in="shadowBlurOuter1" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.24 0"/>
+        </filter>
+        <filter id="d" width="118.8%" height="118.8%" x="-9.4%" y="-6.3%" filterUnits="objectBoundingBox">
+            <feGaussianBlur in="SourceAlpha" result="shadowBlurInner1" stdDeviation="2"/>
+            <feOffset in="shadowBlurInner1" result="shadowOffsetInner1"/>
+            <feComposite in="shadowOffsetInner1" in2="SourceAlpha" k2="-1" k3="1" operator="arithmetic" result="shadowInnerInner1"/>
+            <feColorMatrix in="shadowInnerInner1" result="shadowMatrixInner1" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.08 0"/>
+            <feGaussianBlur in="SourceAlpha" result="shadowBlurInner2" stdDeviation="2"/>
+            <feOffset in="shadowBlurInner2" result="shadowOffsetInner2"/>
+            <feComposite in="shadowOffsetInner2" in2="SourceAlpha" k2="-1" k3="1" operator="arithmetic" result="shadowInnerInner2"/>
+            <feColorMatrix in="shadowInnerInner2" result="shadowMatrixInner2" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.5 0"/>
+            <feMerge>
+                <feMergeNode in="shadowMatrixInner1"/>
+                <feMergeNode in="shadowMatrixInner2"/>
+            </feMerge>
+        </filter>
+        <linearGradient id="e" x1="0%" y1="0%" y2="100%">
+            <stop offset="0%" stop-color="#FFDA5B"/>
+            <stop offset="100%" stop-color="#FF9A12"/>
+        </linearGradient>
+        <circle id="f" cx="16" cy="16" r="13.333"/>
+        <filter id="g" width="103.7%" height="103.7%" x="-1.9%" y="-1.9%" filterUnits="objectBoundingBox">
+            <feOffset dx="1" dy="1" in="SourceAlpha" result="shadowOffsetInner1"/>
+            <feComposite in="shadowOffsetInner1" in2="SourceAlpha" k2="-1" k3="1" operator="arithmetic" result="shadowInnerInner1"/>
+            <feColorMatrix in="shadowInnerInner1" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.24 0"/>
+        </filter>
+        <path id="h" d="M13.246 13.066c-.2 0-.402.018-.6.051a2.808 2.808 0 0 0-2.129 1.639c-.38.851-.437 1.94-.154 2.904.225.768.671 1.395 1.264 1.765.462.292 1.03.442 1.639.442.202 0 .406-.017.61-.051.76-.127 1.41-.52 1.832-1.103.409-.567.618-1.308.618-2.201 0-.764-.164-1.84-.943-2.617-.535-.534-1.294-.83-2.137-.83zM18.689 24c-.267 0-.569-.02-.899-.054a7.598 7.598 0 0 1-2.115-.541 7.641 7.641 0 0 1-2.45-1.644c-.908-.002-1.758-.202-2.39-.562-.928-.532-1.595-1.172-2.095-2.015-.525-.885-.77-1.882-.737-2.963.063-2.17 1.364-4.014 3.31-4.7a5.746 5.746 0 0 1 1.911-.321c1.122 0 2.22.326 3.09.922 1.382.944 2.21 2.585 2.21 4.39 0 1.084-.29 2.102-.842 2.944-.277.42-.616.793-1.005 1.097-.125.1-.255.192-.388.285.541 1.079 1.71 1.965 3.57 2.704l.141.057-.102.108c-.194.198-.586.293-1.207.293h-.002zm3.156-1.6c-.383 0-.711-.137-.978-.411a1.355 1.355 0 0 1-.404-.99c0-.388.136-.722.404-.993.265-.27.595-.408.978-.408.385 0 .717.137.982.408.266.271.402.605.402.992 0 .389-.136.723-.402.99a1.325 1.325 0 0 1-.982.412zm-.583-3.597c-.643-2.703-1.647-8.016-1.661-8.512a2.24 2.24 0 0 1 .627-1.616C20.648 8.24 21.205 8 21.8 8c.609 0 1.197.26 1.622.714.406.437.61 1 .574 1.581-.02.367-1.075 5.915-1.624 8.485l-.023.109-.106-.036a1.138 1.138 0 0 0-.398-.066 1.2 1.2 0 0 0-.452.084l-.104.046-.027-.114z"/>
+        <filter id="i" width="112.5%" height="112.5%" x="-6.3%" y="-6.3%" filterUnits="objectBoundingBox">
+            <feGaussianBlur in="SourceAlpha" result="shadowBlurInner1" stdDeviation=".5"/>
+            <feOffset dy="1" in="shadowBlurInner1" result="shadowOffsetInner1"/>
+            <feComposite in="shadowOffsetInner1" in2="SourceAlpha" k2="-1" k3="1" operator="arithmetic" result="shadowInnerInner1"/>
+            <feColorMatrix in="shadowInnerInner1" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.121688179 0"/>
+        </filter>
+    </defs>
+    <g fill="none" fill-rule="evenodd">
+        <g transform="translate(1)">
+            <use fill="#000" filter="url(#a)" xlink:href="#b"/>
+            <use fill="url(#c)" xlink:href="#b"/>
+            <use fill="#000" filter="url(#d)" xlink:href="#b"/>
+        </g>
+        <g transform="translate(1)">
+            <use fill="url(#e)" xlink:href="#f"/>
+            <use fill="#000" filter="url(#g)" xlink:href="#f"/>
+        </g>
+        <g transform="translate(1)">
+            <use fill="#EB782C" xlink:href="#h"/>
+            <use fill="#000" filter="url(#i)" xlink:href="#h"/>
+        </g>
+    </g>
+</svg>

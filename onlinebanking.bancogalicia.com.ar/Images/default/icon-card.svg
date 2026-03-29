@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="30px" height="22px" viewBox="0 0 30 22" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 52.2 (67145) - http://www.bohemiancoding.com/sketch -->
+    <title>Group</title>
+    <desc>Created with Sketch.</desc>
+    <g id="Symbols" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="icon/tarjetas/alert" transform="translate(-9.000000, -13.000000)" fill="#FFFFFF" fill-rule="nonzero">
+            <g id="Group" transform="translate(9.000000, 13.000000)">
+                <path d="M26.1627907,0 L3.8372093,0 C1.70930233,0 0,1.684375 0,3.78125 L0,18.21875 C0,20.315625 1.70930233,22 3.8372093,22 L26.1627907,22 C28.2906977,22 30,20.315625 30,18.21875 L30,3.78125 C30,1.684375 28.2906977,0 26.1627907,0 Z M3.8372093,2.0625 L26.1627907,2.0625 C27.1395349,2.0625 27.9069767,2.81875 27.9069767,3.78125 L27.9069767,6.1875 L2.09302326,6.1875 L2.09302326,3.78125 C2.09302326,2.81875 2.86046512,2.0625 3.8372093,2.0625 Z M26.1627907,19.9375 L3.8372093,19.9375 C2.86046512,19.9375 2.09302326,19.18125 2.09302326,18.21875 L2.09302326,8.25 L27.9069767,8.25 L27.9069767,18.21875 C27.9069767,19.18125 27.1395349,19.9375 26.1627907,19.9375 Z" id="Shape"></path>
+                <rect id="Rectangle-path" x="4.77906977" y="11" width="7.39534884" height="2.0625"></rect>
+                <rect id="Rectangle-path" x="4.77906977" y="15.125" width="15.8372093" height="2.0625"></rect>
+            </g>
+        </g>
+    </g>
+</svg>

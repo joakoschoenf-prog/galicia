@@ -1,0 +1,19 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+onlinebanking.bancogalicia.com.ar	TRUE	/	FALSE	1999999999	ASP.NET_SessionId	egqoxkt22dm4y0dqform5fvx
+.bancogalicia.com.ar	TRUE	/	FALSE	1999999999	Luke	967d0936-4f1a-4830-bd2a-f829a088f68f
+.bancogalicia.com.ar	TRUE	/	FALSE	1999999999	R2D2	https://bcdn-god.we-stats.com/scripts/ad1a29c5/ad1a29c5.js
+onlinebanking.bancogalicia.com.ar	TRUE	/	FALSE	1999999999	__RequestVerificationToken	mYpZYZbMPw7_8VMNREuwX29w0tHs9-vo03QqOGaufZQlbspZLED4q-mtM5YlbbWcOQOGmEl9wtB0KoJmDHilkJwCZaPoSntP6Byc-5I0MDE1
+.bancogalicia.com.ar	TRUE	/	FALSE	1999999999	TS017bfb32	01f07bd103b13f92db83c917725541229a71cd0a9acd182596e19efe429380a2f772e9450ee219748b8708daa3ee057bd6be657cfa
+portals3.galicia.ar	TRUE	/	FALSE	1999999999	AWSALB	oX4MWP4PW2DtQ/N5YW4vuJwyXV3zd920dPRzurDiXBHTietmRuoVn4Pcrrr0tM18fB5l0PSUqxMx86265B2DIMZ1NDZlWNkMzarGruw+3/WvYqsEZnRgmdFRrayR
+portals3.galicia.ar	TRUE	/	FALSE	1999999999	AWSALBCORS	oX4MWP4PW2DtQ/N5YW4vuJwyXV3zd920dPRzurDiXBHTietmRuoVn4Pcrrr0tM18fB5l0PSUqxMx86265B2DIMZ1NDZlWNkMzarGruw+3/WvYqsEZnRgmdFRrayR
+portals3.galicia.ar	TRUE	/	FALSE	1999999999	SameSite	None
+onlinebanking.bancogalicia.com.ar	TRUE	/	FALSE	1999999999	f5_cspm	1234
+onlinebanking.bancogalicia.com.ar	TRUE	/	FALSE	1999999999	ADRUM_BTs	R:60|s:f
+onlinebanking.bancogalicia.com.ar	TRUE	/	FALSE	1999999999	ADRUM_BTg	R:60|g:785c4e96-fb55-41d8-993e-2ebc9a8186fe
+onlinebanking.bancogalicia.com.ar	TRUE	/	FALSE	1999999999	ADRUM_BTa	R:60|g:375db40f-68a1-43e1-9a81-65f3cdb804fe|n:bancogalicia-prod_81ba9771-6215-4afc-bb2b-52263900072d
+onlinebanking.bancogalicia.com.ar	TRUE	/	FALSE	1999999999	SameSite	None
+onlinebanking.bancogalicia.com.ar	TRUE	/	FALSE	1999999999	ADRUM_BT1	R:60|i:1437420|t:1774764042278
+onlinebanking.bancogalicia.com.ar	TRUE	/	FALSE	1999999999	ADRUM_BTn	R:60|n:bancogalicia-prod_81ba9771-6215-4afc-bb2b-52263900072d
+onlinebanking.bancogalicia.com.ar	TRUE	/	FALSE	1999999999	TS010dd3b2	01f07bd10370b68e7cded34dd047825f52707da2f6c233c299764de27ff978967d8d91d97c8ab3041036a58b98d2b9d3afd2a53d2a
+

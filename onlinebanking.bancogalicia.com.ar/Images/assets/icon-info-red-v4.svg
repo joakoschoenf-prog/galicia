@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16">
+    <defs>
+        <filter id="wruh91x73a" width="200%" height="200%" x="-50%" y="-35.7%" filterUnits="objectBoundingBox">
+            <feOffset dy="2" in="SourceAlpha" result="shadowOffsetOuter1"/>
+            <feGaussianBlur in="shadowOffsetOuter1" result="shadowBlurOuter1" stdDeviation="2"/>
+            <feColorMatrix in="shadowBlurOuter1" values="0 0 0 0 0.81323596 0 0 0 0 0 0 0 0 0 0 0 0 0 0.08 0"/>
+        </filter>
+        <circle id="enbi8s08nb" cx="8" cy="8" r="7"/>
+    </defs>
+    <g fill="none" fill-rule="evenodd">
+        <g>
+            <g>
+                <g>
+                    <g>
+                        <g transform="translate(-304 -392) translate(304 390) translate(0 2)">
+                            <use fill="#000" filter="url(#wruh91x73a)" xlink:href="#enbi8s08nb"/>
+                            <circle cx="8" cy="8" r="8" fill="#E21414"/>
+                        </g>
+                        <path fill="#FFF" d="M8 6.75c.414 0 .75.328.75.76v3.48c0 .385-.28.703-.648.753L8 11.75c-.414 0-.75-.328-.75-.76V7.51c0-.385.28-.703.648-.753L8 6.75zm0-2.5c.482 0 .875.392.875.874C8.875 5.607 8.482 6 8 6s-.875-.393-.875-.876c0-.482.393-.874.875-.874z" transform="translate(-304 -392) translate(304 390) translate(0 2) matrix(1 0 0 -1 0 16)"/>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

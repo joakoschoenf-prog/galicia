@@ -1,0 +1,18 @@
+<svg viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <filter color-interpolation-filters="auto" id="a">
+            <feColorMatrix in="SourceGraphic" values="0 0 0 0 0.980392 0 0 0 0 0.392157 0 0 0 0 0.000000 0 0 0 1.000000 0"/>
+        </filter>
+        <filter color-interpolation-filters="auto" id="b">
+            <feColorMatrix in="SourceGraphic" values="0 0 0 0 0.745098 0 0 0 0 0.745098 0 0 0 0 0.745098 0 0 0 1.000000 0"/>
+        </filter>
+    </defs>
+    <g transform="translate(-38 -1722)" filter="url(#a)" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g transform="translate(38 1722)" filter="url(#b)">
+            <g transform="translate(24 8)" stroke="#000" stroke-width="3.2">
+                <circle cx="32.156" cy="9" r="9"/>
+                <path d="M50.604 36.533c-5.63-7.262-14.518-11.527-23.948-11.493C16.037 25.066 6.22 30.467.828 39.248c-1.679 2.743-.724 6.274 2.134 7.885 2.857 1.612 6.535.695 8.214-2.048 2.582-4.162 6.87-7.089 11.812-8.064l-2.06 13.858-14.36 22.068a5.563 5.563 0 0 0-.273 5.802c1.006 1.84 2.966 3.017 5.13 3.08 2.162.064 4.194-.995 5.315-2.772L28.28 61.33l2 1.425c1.51 1.088 2.4 2.795 2.4 4.608v8.64c0 3.181 2.686 5.76 6 5.76s6-2.579 6-5.76V67.36c-.013-5.436-2.677-10.553-7.2-13.824l-4.288-3.072 1.728-11.95a17.722 17.722 0 0 1 6.096 4.958c1.286 1.646 3.39 2.509 5.518 2.263 2.128-.247 3.958-1.564 4.8-3.456a5.57 5.57 0 0 0-.718-5.719l-.012-.027z"/>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,27 @@
+HTTrack3.49-2+htsswf+htsjava launched on Sun, 29 Mar 2026 02:58:38 at https://onlinebanking.bancogalicia.com.ar/login +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://onlinebanking.bancogalicia.com.ar/login -O1 "C:\My Web Sites\galicia" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+02:58:49	Error: 	"Not Found" (404) at link https://onlinebanking.bancogalicia.com.ar/images/assets/logo_ios_76x76.png (from https://onlinebanking.bancogalicia.com.ar/login)
+03:00:42	Error: 	"Bad Request" (400) at link https://www.googletagmanager.com/gtm.js?id= (from https://onlinebanking.bancogalicia.com.ar/login)
+03:00:44	Error: 	"Not Found" (404) at link https://onlinebanking.bancogalicia.com.ar/Content/bootstrap/glyphicons-halflings-regular.svg (from https://onlinebanking.bancogalicia.com.ar/Content/bootstrap.min.css?v=639009612717480000)
+03:00:45	Error: 	"Not Found" (404) at link https://onlinebanking.bancogalicia.com.ar/Content/fonts/fontawesome-webfont.eot (from https://onlinebanking.bancogalicia.com.ar/Content/default.min.css?v=639009612938530000)
+03:00:45	Error: 	"Not Found" (404) at link https://onlinebanking.bancogalicia.com.ar/Content/fonts/fontawesome-webfont.eot? (from https://onlinebanking.bancogalicia.com.ar/Content/default.min.css?v=639009612938530000)
+03:00:46	Error: 	"Not Found" (404) at link https://onlinebanking.bancogalicia.com.ar/images/default/big-icon-alert.svg.svg (from https://onlinebanking.bancogalicia.com.ar/Content/default.min.css?v=639009612938530000)
+03:00:46	Error: 	"Not Found" (404) at link https://onlinebanking.bancogalicia.com.ar/images/flechaDerecha.svg (from https://onlinebanking.bancogalicia.com.ar/Content/default.min.css?v=639009612938530000)
+03:00:46	Error: 	"Not Found" (404) at link https://onlinebanking.bancogalicia.com.ar/images/flechaabajo.svg (from https://onlinebanking.bancogalicia.com.ar/Content/default.min.css?v=639009612938530000)
+03:00:46	Error: 	"Not Found" (404) at link https://onlinebanking.bancogalicia.com.ar/images/art/99-AutÃ³ctono-Guillermo-BasÃ­lico.jpg (from https://onlinebanking.bancogalicia.com.ar/Content/default.min.css?v=639009612938530000)
+03:00:47	Error: 	"Not Found" (404) at link https://onlinebanking.bancogalicia.com.ar/images/assets/NextelMin.svg (from https://onlinebanking.bancogalicia.com.ar/Content/default.min.css?v=639009612938530000)
+03:00:47	Error: 	"Not Found" (404) at link https://onlinebanking.bancogalicia.com.ar/images/default/icon-check-mini.svg (from https://onlinebanking.bancogalicia.com.ar/Content/default.min.css?v=639009612938530000)
+03:00:47	Warning: 	Found for https://onlinebanking.bancogalicia.com.ar/prestamos/posventa/
+03:00:47	Warning: 	File has moved from https://onlinebanking.bancogalicia.com.ar/prestamos/posventa/ to /error/errorout
+03:00:47	Warning: 	Found for https://onlinebanking.bancogalicia.com.ar/
+03:00:47	Warning: 	File has moved from https://onlinebanking.bancogalicia.com.ar/ to /login
+03:00:47	Error: 	"Not Found" (404) at link https://onlinebanking.bancogalicia.com.ar/images/default/drawing-1.svg (from https://onlinebanking.bancogalicia.com.ar/images/default/error-403.svg)
+
+HTTrack Website Copier/3.49-2 mirror complete in 2 minutes 9 seconds : 402 links scanned, 387 files written (17163465 bytes overall) [15917224 bytes received at 123389 bytes/sec], 1642256 bytes transferred using HTTP compression in 8 files, ratio 14%, 1.0 requests per connection
+(12 errors, 4 warnings, 0 messages)

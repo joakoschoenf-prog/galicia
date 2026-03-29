@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="39px" height="47px" viewBox="0 0 39 47" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: sketchtool 41 (35326) - http://www.bohemiancoding.com/sketch -->
+    <title>B78A0238-BB76-4AC5-A253-0A620D5A026F</title>
+    <desc>Created with sketchtool.</desc>
+    <defs></defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="pagos.emptystate.768-" transform="translate(-365.000000, -742.000000)" fill="#FF6600">
+            <g id="agenda" transform="translate(24.000000, 574.000000)">
+                <g id="error" transform="translate(0.000000, 44.000000)">
+                    <g id="Group-2" transform="translate(165.000000, 124.000000)">
+                        <g id="historial-de-pagos" transform="translate(176.000000, 0.000000)">
+                            <g id="Layer_2">
+                                <g id="Layer_1-2">
+                                    <path d="M6,6 L8,6 L8,15 L18,15 L18,6 L27,6 L27,23 L29,23 L29,4 L25,4 L25,0 L0,0 L0,33 L4,33 L4,37 L15,37 L15,35 L6,35 L6,6 Z M16,13 L10,13 L10,6 L16,6 L16,13 Z M2,31 L2,2 L23,2 L23,4 L4,4 L4,31 L2,31 Z" id="Shape"></path>
+                                    <path d="M28,25 C21.9248678,25 17,29.9248678 17,36 C17,42.0751322 21.9248678,47 28,47 C34.0751322,47 39,42.0751322 39,36 C39,29.9248678 34.0751322,25 28,25 L28,25 Z M28,45 C23.0294373,45 19,40.9705627 19,36 C19,31.0294373 23.0294373,27 28,27 C32.9705627,27 37,31.0294373 37,36 C37,38.3869484 36.0517884,40.6761336 34.363961,42.363961 C32.6761336,44.0517884 30.3869484,45 28,45 L28,45 Z" id="Shape"></path>
+                                    <rect id="Rectangle-path" x="8" y="19" width="13" height="2"></rect>
+                                    <rect id="Rectangle-path" x="8" y="23" width="10" height="2"></rect>
+                                    <rect id="Rectangle-path" x="8" y="29" width="5" height="2"></rect>
+                                    <polygon id="Shape" points="27 37.59 24.71 35.29 23.29 36.71 27 40.41 32.71 34.71 31.29 33.29"></polygon>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

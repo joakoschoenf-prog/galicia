@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12">
+    <g fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g stroke="#717780" stroke-width="1.5">
+            <g>
+                <g>
+                    <g>
+                        <path d="M.313 9.687L9.688.312M9.688 9.687L.313.312" transform="translate(-1079 -531) translate(1079 531) translate(1 1)"/>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

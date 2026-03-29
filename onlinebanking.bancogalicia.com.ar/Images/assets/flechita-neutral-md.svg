@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+    <g fill="none" fill-rule="evenodd">
+        <g>
+            <g>
+                <g>
+                    <g>
+                        <g>
+                            <path d="M0 0H20V20H0z" transform="translate(-353 -435) translate(264 425) translate(87) rotate(90 6 16)"/>
+                        </g>
+                        <g fill="#707781" fill-rule="nonzero">
+                            <path d="M13.668 5.083L9.042.33C8.616-.11 7.905-.11 7.48.329c-.426.438-.426 1.168 0 1.606L10.21 4.76H1.105C.49 4.759 0 5.262 0 5.895 0 6.528.49 7.03 1.105 7.03h9.106L7.479 9.838c-.426.438-.426 1.169 0 1.607.221.227.505.34.79.34.284 0 .568-.113.789-.34l4.61-4.739c.206-.21.332-.503.332-.811 0-.308-.11-.6-.332-.812z" transform="translate(-353 -435) translate(264 425) translate(87) rotate(90 6 16) rotate(-90 10.5 6.5)"/>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

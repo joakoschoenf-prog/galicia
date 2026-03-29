@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80">
+    <g fill="none" fill-rule="evenodd">
+        <g>
+            <g>
+                <g transform="translate(-339 -324) translate(263 284) translate(76 40)">
+                    <circle cx="40" cy="40" r="33.333" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.381"/>
+                    <circle cx="40" cy="40" r="3.333" fill="#000"/>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

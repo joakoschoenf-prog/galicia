@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48">
+    <defs>
+        <rect id="a" width="48" height="48" rx="4.5"/>
+    </defs>
+    <g fill="none" fill-rule="evenodd">
+        <mask id="b" fill="#fff">
+            <use xlink:href="#a"/>
+        </mask>
+        <path stroke="#FA6400" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.16" d="M12.571 33.143H35.43m0 0H12.57S14.857 31.19 14.857 24c0-5.714 3.904-10.77 9.143-10.77 5.239 0 9.143 5.056 9.143 10.77 0 7.153 2.286 9.143 2.286 9.143zM24 13.23v-2.944 2.944zm7.902-1.015a9.838 9.838 0 0 1 2.146 1.618 9.739 9.739 0 0 1 1.618 2.147M33.181 8A9.905 9.905 0 0 1 40 14.82m-23.902-2.605a9.676 9.676 0 0 0-3.764 3.765M14.819 8A9.905 9.905 0 0 0 8 14.82M26.286 37.714a2.286 2.286 0 0 1-4.572 0" mask="url(#b)"/>
+    </g>
+</svg>

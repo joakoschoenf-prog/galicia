@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+    <g fill="none" fill-rule="evenodd" transform="translate(1.25 1.25)">
+        <circle cx="8.75" cy="8.75" r="8.75" stroke="#FA6400" stroke-linecap="round" stroke-linejoin="round" stroke-width=".96"/>
+        <g transform="translate(8.125 3.75)">
+            <path stroke="#FA6400" stroke-linecap="round" stroke-linejoin="round" stroke-width=".96" d="M.813 0v7.188"/>
+            <circle cx=".625" cy="9.063" r="1" fill="#FA6400"/>
+        </g>
+    </g>
+</svg>

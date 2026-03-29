@@ -1,0 +1,17 @@
+<svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <defs>
+        <filter color-interpolation-filters="auto" id="a">
+            <feColorMatrix in="SourceGraphic" values="0 0 0 0 1.000000 0 0 0 0 0.392157 0 0 0 0 0.000000 0 0 0 1.000000 0"/>
+        </filter>
+        <circle id="b" cx="40" cy="40" r="33.333"/>
+    </defs>
+    <g transform="translate(-52)" filter="url(#a)" fill="none" fill-rule="evenodd">
+        <g transform="translate(52)">
+            <mask id="c" fill="#fff">
+                <use xlink:href="#b"/>
+            </mask>
+            <use stroke="#000" stroke-width="2.381" fill-opacity=".4" fill="#2B2B2B" stroke-linecap="round" stroke-linejoin="round" xlink:href="#b"/>
+            <circle fill="#000" mask="url(#c)" cx="40" cy="40" r="3.333"/>
+        </g>
+    </g>
+</svg>

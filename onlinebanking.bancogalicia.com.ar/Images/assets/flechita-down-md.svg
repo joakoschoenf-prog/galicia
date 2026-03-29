@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="12px" height="14px" viewBox="0 0 12 14" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>icon/md/arrow/up copy 3@2x</title>
+    <defs>
+        <filter id="filter-1">
+            <feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 0.772549 0 0 0 0 0.066667 0 0 0 0 0.066667 0 0 0 1.000000 0"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="FIMA" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="02---Fima---Rentabilidad---01.1" transform="translate(-379.000000, -232.000000)">
+            <g id="icon/md/arrow/up-copy-3" transform="translate(373.000000, 227.000000)" filter="url(#filter-1)">
+                <g transform="translate(12.000000, 12.000000) scale(1, -1) translate(-12.000000, -12.000000) ">
+                    <g id="icon-/-flecha-UP" transform="translate(2.000000, 2.000000)">
+                        <g id="Group-6">
+                            <rect id="Rectangle-3" x="0" y="0" width="20" height="20"></rect>
+                        </g>
+                        <g id="noun_Arrow_1920806-Copy" transform="translate(10.000000, 10.000000) rotate(-90.000000) translate(-10.000000, -10.000000) translate(3.000000, 4.000000)" fill="#36A04C" fill-rule="nonzero">
+                            <path d="M13.6684211,5.08347676 L9.04210526,0.328620605 C8.61578947,-0.109540202 7.90526316,-0.109540202 7.47894737,0.328620605 C7.05263158,0.766781411 7.05263158,1.49704942 7.47894737,1.93521023 L10.2105263,4.7589132 L1.10526316,4.7589132 C0.489473684,4.7589132 1.13686838e-13,5.26198672 1.13686838e-13,5.89488567 C1.13686838e-13,6.52778461 0.489473684,7.03085813 1.10526316,7.03085813 L10.2105263,7.03085813 L7.47894737,9.83833292 C7.05263158,10.2764937 7.05263158,11.0067617 7.47894737,11.4449225 C7.7,11.672117 7.98421053,11.7857143 8.26842105,11.7857143 C8.55263158,11.7857143 8.83684211,11.672117 9.05789474,11.4449225 L13.6684211,6.70629457 C13.8736842,6.49532825 14,6.20322105 14,5.89488567 C14,5.58655028 13.8894737,5.29444308 13.6684211,5.08347676 Z" id="Shape"></path>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>
